@@ -12,7 +12,7 @@ app.use("/", userRoute);
 app.get("/", (req, res) => {
   res.sendFile(path.join(__dirname, "PUBLIC", "index.html"));
 });
-
+module.exports = app;
 // Startup Server NodeJS
 app.listen(PORT, () => {
   console.log(`Server is running with: http://localhost:${PORT}`);
